@@ -65,5 +65,5 @@ python3 douyin_index_cli.py --help
 
 - [平台完整 API 文档](https://feedmcp.com/apis/douyin/?utm_source=github&utm_medium=repo&utm_campaign=douyin-index-api)
 - [领取免费 $0.10 试用 Key](https://feedmcp.com/console/keys/?utm_source=github&utm_medium=repo&utm_campaign=douyin-index-api)
-- [FeedMCP 主仓库（21 平台 193 接口）](https://github.com/FeedMCP/feedmcp)
+- [FeedMCP 主仓库（21 平台 190+ 接口）](https://github.com/FeedMCP/feedmcp)
 - [Hosted Remote MCP（欧美 & 中文 21 平台）](https://github.com/FeedMCP/social-media-mcp)
